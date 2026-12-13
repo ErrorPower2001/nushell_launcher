@@ -1,3 +1,7 @@
+Consider / 请考虑 [EasyRun](https://github.com/ErrorPower2001/EasyRun/)
+
+---
+
 <div style="display: inline-flex; background-color: #808080; border-radius: 8px; padding: 4px; margin: auto;">
 	<a href="#description" style="display: block; padding: 6px 16px; border-radius: 6px; text-decoration: none; color: #333333; background-color: #ffffff; font-size: 16px; font-family: sans-serif; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">ENGLISH</a>
 	<a href="#描述" style="display: block; padding: 6px 16px; border-radius: 6px; text-decoration: none; color: #e0e0e0; font-size: 16px; font-family: sans-serif;">简体中文</a>
